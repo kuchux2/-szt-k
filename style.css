@@ -1,0 +1,110 @@
+body{
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 2.3rem;
+    display: flex;
+}
+.backgr{
+    margin-inline: auto;
+    background-color: darkorange;
+    width: 60%;
+    border-radius: 10px;
+    border: black solid 4px;
+}
+.backgrInner{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+.active{
+    background-color: rgb(243, 247, 21);
+    border-radius: 5px;
+}
+.basic{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    padding: 10px;
+    color: black;
+    font-size: 1.3em;
+}
+.LNKO:hover{
+    background-color: rgb(243, 247, 21);
+    border-radius: 5px;
+    font-size: 1.5em;
+}
+.LKKT:hover{
+    background-color: rgb(243, 247, 21);
+    border-radius: 5px;
+    font-size: 1.5em;
+}
+.osztokNum:hover{
+    background-color: rgb(243, 247, 21);
+    border-radius: 5px;
+    font-size: 1.5em;
+}
+hr{
+    background-color: black;
+    height: 2px;
+    opacity: 0.4;
+    width: 60%;
+}
+.bevezetoSzoveg{
+    padding: 10px;
+    font-size: 0.9em;
+    text-align: justify;
+}
+.output{
+    margin: 10px;
+}
+#Num{
+    height: 30px;
+    font-size: 20px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    
+}
+#btn{
+    height: 37px;
+    font-size: 20px;
+}
+.osztokInfo{
+    margin-inline: 20px;
+}
+label{
+    margin-left: 10px;
+}
+input {
+    height: 30px;
+    margin-bottom: 10px;
+    font-size: 20px;
+    width: 120px;
+    border-radius: 5px;
+}
+#LnkoBtn, #LkktBtn{
+    height: 37px;
+    font-size: 20px;
+    
+}
+
+@media only screen and (max-width: 800px){
+    .backgr{
+        margin-inline: auto;
+    background-color: darkorange;
+    width: 75%;
+    border-radius: 10px;
+    border: black solid 4px;
+    }
+}
+@media only screen and (max-width: 600px){
+    .backgr{
+        margin-inline: auto;
+    background-color: darkorange;
+    width: 100%;
+    border-radius: 10px;
+    border: black solid 4px;
+    }
+}

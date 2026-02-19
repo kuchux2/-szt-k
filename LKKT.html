@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Ósztók</title>
+</head>
+<body>
+    <div class="backgr">
+        <div class="backgrInner">
+            <a href="LNKO.html" class="LNKO basic">LNKÓ</a>
+            <a href="LKKT.html" class="LKKT basic active">LKKT</a>
+            <a href="Osztok.html" class="osztokNum basic">Ósztók száma</a>    
+        </div>
+        <hr>
+        <div class="osztokInfo">Ez a program gyorsan kiszámolja két pozitív egész szám legkisebb közös többszörösét (LKKT). Csak írd be a két számot, és a program megmutatja, melyik a legkisebb szám, ami mindkettőnek többszöröse. Így könnyen megtalálhatod a számok közös többszörösét.</div>
+        <hr>
+        <label>Számok:</label>
+        
+        <span>
+            <input type="number" id="NumOne">
+            ;
+            <input type="number" id="NumTwo">
+            </span>
+            <button id="LkktBtn">keresni</button>
+            <div id="LkktOutput"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
