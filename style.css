@@ -1,110 +1,109 @@
+* {
+    box-sizing: border-box;
+}
+
 body{
-    width: 100%;
-    height: 100%;
     margin: 0;
     font-family: Georgia, 'Times New Roman', Times, serif;
-    font-size: 2.3rem;
+    font-size: clamp(16px, 2vw, 22px); /* reszponzív betűméret */
     display: flex;
+    justify-content: center;   /* középre */
+    align-items: flex-start;
+    min-height: 100vh;
+    background-color: #f2f2f2;
 }
+
+/* ===== Fő doboz ===== */
 .backgr{
-    margin-inline: auto;
     background-color: darkorange;
-    width: 60%;
+    width: min(95%, 900px); /* max 900px, mobilon 95% */
     border-radius: 10px;
     border: black solid 4px;
+    padding: 15px;
 }
+
+/* ===== Felső navigáció ===== */
 .backgrInner{
     display: flex;
-    flex-direction: row;
+    flex-wrap: wrap; /* mobilon törjön */
     justify-content: space-evenly;
     align-items: center;
-
+    gap: 10px;
 }
+
+/* ===== Link stílus ===== */
+.basic{
+    padding: 10px;
+    color: black;
+    font-size: 1.1em;
+    text-decoration: none;
+}
+
 .active{
     background-color: rgb(243, 247, 21);
     border-radius: 5px;
 }
-.basic{
-    margin-top: 10px;
-    margin-bottom: 20px;
-    padding: 10px;
-    color: black;
-    font-size: 1.3em;
-}
-.LNKO:hover{
-    background-color: rgb(243, 247, 21);
-    border-radius: 5px;
-    font-size: 1.5em;
-}
-.LKKT:hover{
-    background-color: rgb(243, 247, 21);
-    border-radius: 5px;
-    font-size: 1.5em;
-}
+
+/* Hover */
+.LNKO:hover,
+.LKKT:hover,
 .osztokNum:hover{
     background-color: rgb(243, 247, 21);
     border-radius: 5px;
-    font-size: 1.5em;
 }
+
+/* ===== Vonal ===== */
 hr{
     background-color: black;
     height: 2px;
     opacity: 0.4;
     width: 60%;
-}
-.bevezetoSzoveg{
-    padding: 10px;
-    font-size: 0.9em;
-    text-align: justify;
-}
-.output{
-    margin: 10px;
-}
-#Num{
-    height: 30px;
-    font-size: 20px;
-    border-radius: 5px;
-    margin-bottom: 10px;
-    
-}
-#btn{
-    height: 37px;
-    font-size: 20px;
-}
-.osztokInfo{
-    margin-inline: 20px;
-}
-label{
-    margin-left: 10px;
-}
-input {
-    height: 30px;
-    margin-bottom: 10px;
-    font-size: 20px;
-    width: 120px;
-    border-radius: 5px;
-}
-#LnkoBtn, #LkktBtn{
-    height: 37px;
-    font-size: 20px;
-    
+    margin: 15px auto;
 }
 
-@media only screen and (max-width: 800px){
-    .backgr{
-        margin-inline: auto;
-    background-color: darkorange;
-    width: 75%;
-    border-radius: 10px;
-    border: black solid 4px;
-    }
+/* ===== Szöveg ===== */
+.bevezetoSzoveg{
+    padding: 10px;
+    text-align: justify;
 }
-@media only screen and (max-width: 600px){
-    .backgr{
-        margin-inline: auto;
-    background-color: darkorange;
+
+/* ===== Input + gomb ===== */
+input {
+    height: 35px;
+    font-size: 1rem;
     width: 100%;
-    border-radius: 10px;
-    border: black solid 4px;
+    max-width: 150px;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+#LnkoBtn, 
+#LkktBtn,
+#btn{
+    height: 37px;
+    font-size: 1rem;
+    padding: 5px 15px;
+    cursor: pointer;
+}
+
+/* ===== Output ===== */
+.output{
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* ===== Mobil optimalizálás ===== */
+@media (max-width: 600px){
+
+    .backgrInner{
+        flex-direction: column; /* menü egymás alatt */
+    }
+
+    input{
+        max-width: 100%;
+    }
+
+    body{
+        font-size: 16px;
     }
 }
